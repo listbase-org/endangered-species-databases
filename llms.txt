@@ -1,0 +1,40 @@
+# IUCN Critically Endangered Species Database
+
+> IUCN Red List critically endangered species database. 9,586 species across plants, animals, fungi, and chromista with full taxonomy.
+
+This repository contains a database of iucn critically endangered species database covering 1 datasets with 9,586 records.
+
+## Available Formats
+
+- SQLite database (.db) — ready to query
+- SQL dump (.sql) — import into MySQL, PostgreSQL, MariaDB, etc.
+- Excel, CSV, PDF — available at https://listbase.org
+
+## Data Structure
+
+Table: `species`
+- `taxonid` (TEXT)
+- `scientific_name` (TEXT NOT NULL)
+- `main_common_name` (TEXT)
+- `kingdom_name` (TEXT)
+- `phylum_name` (TEXT)
+- `class_name` (TEXT)
+- `order_name` (TEXT)
+- `family_name` (TEXT)
+- `genus_name` (TEXT)
+- `category` (TEXT)
+- `taxonomic_authority` (TEXT)
+
+## Download
+
+- GitHub Releases: https://github.com/listbase-org/endangered-species-databases/releases
+- Excel/CSV/PDF: https://listbase.org/en/science/
+
+## License
+
+MIT — Free to use for any purpose.
+
+## About
+
+Maintained by ListBase.org — Free Reference Tables & Lists
+Website: https://listbase.org

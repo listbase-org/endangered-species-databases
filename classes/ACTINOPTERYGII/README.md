@@ -1,0 +1,652 @@
+# ACTINOPTERYGII — IUCN Critically Endangered Species Database
+
+607 records for **ACTINOPTERYGII**.
+
+## Download
+
+| Format | Link |
+|---|---|
+| **SQLite / SQL** (all data) | [GitHub Releases](https://github.com/listbase-org/endangered-species-databases/releases) |
+| **Excel / CSV / PDF** | [listbase.org](https://listbase.org/en/science/) |
+
+## Preview
+
+| taxonid | scientific_name | main_common_name | kingdom_name | phylum_name | class_name | order_name | family_name | genus_name | category | taxonomic_authority |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 39297 | Leptolebias marmoratus | Annual Tropical Killifish | ANIMALIA | CHORDATA | ACTINOPTERYGII | CYPRINODONTIFORMES | RIVULIDAE | Leptolebias | CR | (Ladiges, 1934) |
+| 39299 | Leptopanchax opalescens | Annual Tropical Killifish | ANIMALIA | CHORDATA | ACTINOPTERYGII | CYPRINODONTIFORMES | APLOCHEILIDAE | Leptopanchax | CR | (Myers, 1942) |
+| 39463 | Salmo trutta ssp. aralensis | Aral Sea Trout | ANIMALIA | CHORDATA | ACTINOPTERYGII | SALMONIFORMES | SALMONIDAE | Salmo | CR |  |
+| 40692 | Craterocephalus fluviatilis | Murray Hardyhead | ANIMALIA | CHORDATA | ACTINOPTERYGII | ATHERINIFORMES | ATHERINIDAE | Craterocephalus | CR | McCulloch, 1912 |
+| 40694 | Zenarchopterus robertsi | Robert&#39;s River Garfish | ANIMALIA | CHORDATA | ACTINOPTERYGII | BELONIFORMES | ZENARCHOPTERIDAE | Zenarchopterus | CR | Collette, 1982 |
+| 40695 | Gymnocharacinus bergii | Naked Characin | ANIMALIA | CHORDATA | ACTINOPTERYGII | CHARACIFORMES | CHARACIDAE | Gymnocharacinus | CR | Steindachner, 1903 |
+| 40704 | Rhodeus ocellatus ssp. smithii | Nippon Baratanago | ANIMALIA | CHORDATA | ACTINOPTERYGII | CYPRINIFORMES | ACHEILOGNATHIDAE | Rhodeus | CR | (Regan, 1908) |
+| 41030 | Syngnathus watermeyeri | Estuarine Pipefish | ANIMALIA | CHORDATA | ACTINOPTERYGII | SYNGNATHIFORMES | SYNGNATHIDAE | Syngnathus | CR | Smith, 1963 |
+| 43973 | Polyprion americanus | Wreckfish | ANIMALIA | CHORDATA | ACTINOPTERYGII | PERCIFORMES | POLYPRIONIDAE | Polyprion | CR | (Bloch &amp;amp; Schneider, 1801) |
+| 44461 | Arius festinus |  | ANIMALIA | CHORDATA | ACTINOPTERYGII | SILURIFORMES | ARIIDAE | Arius | CR | Ng &amp;amp; Sparks, 2003 |
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
+
+*Showing 10 of 607 records*
+
+## Schema
+
+```sql
+SELECT * FROM species WHERE class_name = 'ACTINOPTERYGII';
+```
+
+## Stats
+
+- **607** records
+- **600** entries
+
+## Browse & Download
+
+📊 **[View on ListBase](https://listbase.org/en/science/)**
+
+---
+
+Part of [IUCN Critically Endangered Species Database](https://github.com/listbase-org/endangered-species-databases) — 9,586 records.
+
+Made with data from [ListBase.org](https://listbase.org) — Free Reference Tables & Lists
+
+## All Entries (600)
+
+- Acanthobrama centisquama
+- Acanthobrama hadiyahensis
+- Acanthobrama tricolor
+- Acheilognathus brevicaudatus
+- Acheilognathus hypselonotus
+- Achondrostoma occidentale
+- Acipenser fulvescens
+- Acipenser gueldenstaedtii
+- Acipenser oxyrinchus
+- Acipenser stellatus
+- Acrolebias carvalhoi
+- Adrianichthys roseni
+- Akihito futuna
+- Alburnus nasreddini
+- Alburnus timarensis
+- Algansea barbata
+- Algansea lacustris
+- Allodontichthys polylepis
+- Allomogurnda flavimarginata
+- Allomogurnda multicincta
+- Allotoca catarinae
+- Allotoca diazi
+- Allotoca meeki
+- Allotoca zacapuensis
+- Altigena discognathoides
+- Altigena zhui
+- Amatolebias wichi
+- Amphilophus astorquii
+- Amphilophus chancho
+- Amphilophus flaveolus
+- Amphilophus globosus
+- Amphilophus supercilius
+- Amphilophus zaliosus
+- Anabarilius andersoni
+- Anabarilius brevianalis
+- Anabarilius goldenlineus
+- Anabarilius qiluensis
+- Anabarilius yangzonensis
+- Anablepsoides cearensis
+- Anablepsoides speciosus
+- Anaecypris punica
+- Anatolichthys danfordii
+- Anguilla anguilla
+- Aphaniops sirhani
+- Aphyocypris lini
+- Aposturisoma myriodon
+- Apricaphanius saourensis
+- Arius festinus
+- Arius uncinatus
+- Aspiorhynchus laticeps
+- Astroblepus formosus
+- Astroblepus ubidiai
+- Astyanax eremus
+- Astyanax kompi
+- Astyanax salvatoris
+- Atherinella jiloaensis
+- Atlantirivulus lazzarotoi
+- Atlantirivulus maricensis
+- Atlantirivulus nudiventris
+- Atractosteus tristoechus
+- Atrilinea macrolepis
+- Aulonocara baenschi
+- Aulonocara kandeense
+- Aulonocara maylandi
+- Austrolebias ephemerus
+- Austrolebias queguay
+- Azurina eupalama
+- Bagrus meridionalis
+- Bahaba taipingensis
+- Balantiocheilos ambusticauda
+- Barbatula quignardi
+- Barbodes joaquinae
+- Barbodes wynaadensis
+- Barbonymus platysoma
+- Betta cracens
+- Betta fusca
+- Betta hendra
+- Betta omega
+- Betta pardalotos
+- Betta pinguis
+- Betta rutilans
+- Brachiopsilus ziebelli
+- Brachyglanis melas
+- Caecogobius cryptophthalmus
+- Cairnsichthys bitaeniatus
+- Callopanchax monroviae
+- Campellolebias chrysolineatus
+- Campellolebias dorsimaculatus
+- Campellolebias intermedius
+- Carasobarbus harterti
+- Catlocarpio siamensis
+- Ceratoglanis pachynema
+- Chapalichthys pardalis
+- Characidium grajahuense
+- Characidium onca
+- Characidium vestigipinne
+- Chasmistes liorus
+- Chiloglanis ruziziensis
+- Chimarrichthys davidi
+- Chindongo saulosi
+- Chirostoma aculeatum
+- Chirostoma charari
+- Chirostoma melanoccus
+- Chirostoma patzcuaro
+- Chirostoma riojai
+- Chromidotilapia guntheri ssp. loennbergii
+- Chrysoblephus cristiceps
+- Clarias batu
+- Clarias cavernicola
+- Clarias sulcatus
+- Clupea manulensis
+- Cnesterodon iguape
+- Cnesterodon omorgmatos
+- Cnesterodon pirai
+- Cobitis jadovaensis
+- Cobitis kellei
+- Cobitis splendens
+- Cobitis takenoi
+- Copadichromis nkatae
+- Coptodon coffea
+- Coptodon ejagham
+- Coptodon fusiforme
+- Coptodon nigrans
+- Coregonus atterensis
+- Coregonus austriacus
+- Coregonus bavaricus
+- Coregonus danneri
+- Coregonus fontanae
+- Coregonus lucinensis
+- Coregonus vessicus
+- Coreius septentrionalis
+- Corematodus shiranus
+- Corumbataia liliai
+- Corydoras gladysae
+- Corydoras petracinii
+- Coryphaenoides rupestris
+- Craterocephalus fluviatilis
+- Crenicichla cyclostoma
+- Crystallaria cincotta
+- Cynodonichthys kuelpmanni
+- Cynolebias akroa
+- Cynolebias elegans
+- Cynolebias griseus
+- Cynolebias obscurus
+- Cynolebias ochraceus
+- Cyprinodon higuey
+- Cyprinodon julimes
+- Cyprinus barbatus
+- Cyprinus daliensis
+- Cyprinus fuxianensis
+- Cyprinus ilishaestomus
+- Cyprinus megalophthalmus
+- Cyprinus pellegrini
+- Cyprinus qionghaiensis
+- Cyprinus yunnanensis
+- Datnioides pulcher
+- Decorus decorus
+- Delminichthys jadovensis
+- Delminichthys krbavensis
+- Delturus parahybae
+- Devario annnataliae
+- Devario monticola
+- Discocheilus multilepis
+- Elassoma alabamae
+- Empetrichthys latos
+- Enteromius bagbwensis
+- Enteromius boboi
+- Enteromius carcharhinoides
+- Enteromius clauseni
+- Enteromius melanotaenia
+- Eonemachilus yangzonghaiensis
+- Epiplatys coccinatus
+- Epiplatys fasciolatus ssp. josianae
+- Etheostoma chermocki
+- Etheostoma lugoi
+- Etheostoma marmorpinnum
+- Etheostoma percnurum
+- Etheostoma segrex
+- Eviota ocellifer
+- Exyrias volcanus
+- Folifer hainanensis
+- Fundulopanchax gardneri ssp. lacustris
+- Fundulopanchax powelli
+- Fundulopanchax scheeli
+- Fundulus philpisteri
+- Galaxias aequipinnis
+- Galaxias anomalus
+- Galaxias brevissimus
+- Galaxias cobitinis
+- Galaxias eldoni
+- Galaxias gollumoides
+- Galaxias gunaikurnai
+- Galaxias lanceolatus
+- Galaxias longifundus
+- Galaxias macronasus
+- Galaxias mcdowalli
+- Galaxias mungadhan
+- Galaxias prognathus
+- Galaxias pullus
+- Galaxias sp. nov. &#39;Hunter&#39;
+- Galaxias sp. nov. &#39;Moroka&#39;
+- Galaxias sp. nov. &#39;Morwell&#39;
+- Galaxias sp. nov. &#39;Yalmy&#39;
+- Galaxias sp. nov. &#39;slender&#39;
+- Galaxias supremus
+- Galaxias tantangara
+- Gambusia beebei
+- Garcialebias bagual
+- Garcialebias pelotapes
+- Garra arunachalami
+- Garra festai
+- Garra trewavasae
+- Glossolepis dorityi
+- Glyptothorax kashmirensis
+- Glyptothorax kudremukhensis
+- Gobiesox juniperoserrai
+- Gobio gymnostethus
+- Gobio insuyanus
+- Gobiobotia naktongensis
+- Gobulus birdsongi
+- Grundulus quitoensis
+- Gymnocharacinus bergii
+- Gymnodanio strigatus
+- Gymnotus capitimaculatus
+- Gymnotus panamensis
+- Haplochromis aelocephalus
+- Haplochromis antleter
+- Haplochromis apogonoides
+- Haplochromis argenteus
+- Haplochromis bareli
+- Haplochromis cinctus
+- Haplochromis cnester
+- Haplochromis coprologus
+- Haplochromis crocopeplus
+- Haplochromis desfontainii
+- Haplochromis dichrourus
+- Haplochromis guiarti
+- Haplochromis heusinkveldi
+- Haplochromis hiatus
+- Haplochromis iris
+- Haplochromis katunzii
+- Haplochromis microdon
+- Haplochromis obesus
+- Haplochromis pancitrinus
+- Haplochromis parvidens
+- Haplochromis plutonius
+- Haplochromis ptistes
+- Haplochromis pyrrhopteryx
+- Haplochromis sphex
+- Haplochromis sulphureus
+- Haplochromis teunisrasi
+- Haplochromis theliodon
+- Haplochromis ushindi
+- Haplochromis victorianus
+- Haplochromis vonlinnei
+- Harttia villasboas
+- Harttiella intermedia
+- Harttiella janmoli
+- Harttiella parva
+- Harttiella pilosa
+- Hasemania maxillaris
+- Hasemania melanura
+- Hemibagrus punctatus
+- Hemileiocassis panjang
+- Heminoemacheilus hyalinus
+- Hephaestus raymondi
+- Heptapterus multiradiatus
+- Hippocampus waleananus
+- Hubbsina turneri
+- Hucho bleekeri
+- Huso huso
+- Hyalobagrus ornatus
+- Hypancistrus zebra
+- Hyphessobrycon taurocephalus
+- Hypoplectrus liberte
+- Hypostomus yaku
+- Hypseleotris sp. nov. &#39;bald&#39;
+- Hypselobarbus pulchellus
+- Hypselobarbus thomassi
+- Hypsolebias auratus
+- Hypsolebias faouri
+- Hypsolebias gilbertobrasili
+- Hypsolebias hamadryades
+- Hypsolebias janaubensis
+- Hypsolebias marginatus
+- Hypsolebias rufus
+- Hypsolebias shibattai
+- Hypsolebias splendissimus
+- Hypsolebias tocantinensis
+- Hypsolebias virgulatus
+- Isbrueckerichthys saxicola
+- Ituglanis bambui
+- Ituglanis epikarsticus
+- Ituglanis mambai
+- Jenynsia sulfurica
+- Karstsinnectes acridorsalis
+- Kiunga bleheri
+- Knipowitschia ephesi
+- Knipowitschia mrakovcici
+- Knodus shinahota
+- Kolpotocheirodon figueiredoi
+- Kryptolebias campelloi
+- Kryptolebias gracilis
+- Kryptopterus mononema
+- Labeo curriei
+- Labeo mesops
+- Labeobarbus platystomus
+- Labeobarbus ruasae
+- Ladigesia roloffi
+- Lamprologus kungweensis
+- Larimichthys crocea
+- Lepidocephalus pahangensis
+- Leporinus pitingai
+- Leptobotia flavolineata
+- Leptobotia rubrilabris
+- Leptolebias marmoratus
+- Leptopanchax citrinipinnis
+- Leptopanchax itanhaensis
+- Leptopanchax opalescens
+- Limia fuscomaculata
+- Limia garnieri
+- Limia grossidens
+- Limia immaculata
+- Limia islai
+- Limia mandibularis
+- Limia miragoanensis
+- Limia nigrofasciata
+- Limia ornata
+- Limia rivasi
+- Limia sulphurophila
+- Liobagrus chenghaiensis
+- Liobagrus styani
+- Listrura costai
+- Listrura nematopteryx
+- Listrura tetraradiata
+- Lobocheilos lehat
+- Loricaria coximensis
+- Luciobarbus subquincunciatus
+- Macrognathus pentophthalmos
+- Matilebias toba
+- Mchenga conophoros
+- Megadontognathus cuyuniensis
+- Melanocharacidium blennioides
+- Melanochromis chipokae
+- Melanochromis lepidiadaptes
+- Melanorivulus egens
+- Melanorivulus imperatrizensis
+- Melanotaenia bowmani
+- Melanotaenia klasioensis
+- Melanotaenia kokasensis
+- Melanotaenia lacunosa
+- Melanotaenia longispina
+- Melanotaenia mairasi
+- Melanotaenia sneideri
+- Melanotaenia sp. nov. &#39;Malanda&#39;
+- Melanotaenia sp. nov. &#39;Running River&#39;
+- Melanotaenia susii
+- Melanotaenia urisa
+- Mesonoemacheilus herrei
+- Metriaclima koningsi
+- Metriaclima usisyae
+- Microglanis robustus
+- Microlepidogaster perforatus
+- Microphis kaipuae
+- Microphysogobio rapidus
+- Milyeringa justitia
+- Moema claudiae
+- Moema piriana
+- Mogurnda aiwasoensis
+- Mogurnda kaimana
+- Mogurnda maccuneae
+- Mogurnda mbuta
+- Mogurnda mosa
+- Mogurnda thermophila
+- Monopterus desilvai
+- Nannostomus mortenthaleri
+- Nemacheilus dori
+- Nematolebias catimbau
+- Nematolebias papilliferus
+- Neobola fluviatilis
+- Neochanna heleios
+- Neocottus thermalis
+- Neofundulus acutirostratus
+- Neolebias lozii
+- Neolissochilus bovanicus
+- Neoophorus regalis
+- Neoplecostomus botucatu
+- Neoplecostomus watersi
+- Neosilurus gloveri
+- Neostethus ctenophorus
+- Neostethus robertsi
+- Nothobranchius fuscotaeniatus
+- Nothobranchius mkuziensis
+- Nothobranchius steinforti
+- Notholebias cruzi
+- Notholebias fractifasciatus
+- Notropis calabazas
+- Notropis calientis
+- Notropis marhabatiensis
+- Noturus crypticus
+- Nyassachromis breviceps
+- Oncorhynchus nerka
+- Oncorhynchus sp. nov. &#39;Acaponeta Trout&#39;
+- Oncorhynchus sp. nov. &#39;Baluarte Trout&#39;
+- Oncorhynchus sp. nov. &#39;Northern Conchos Trout&#39;
+- Onychostoma angustistomatum
+- Ophthalmolebias bokermanni
+- Ophthalmolebias ilheusensis
+- Ophthalmolebias perpendicularis
+- Oreochromis chungruruensis
+- Oreochromis hunteri
+- Oreochromis karomo
+- Oreochromis karongae
+- Oreochromis lidole
+- Oreochromis mortimeri
+- Oreochromis squamipinnis
+- Oreoglanis lepturus
+- Orestias minuta
+- Orestias tutini
+- Orestias uruni
+- Orthochromis uvinzae
+- Oryzias soerotoi
+- Oryzias timorensis
+- Otothyris juquiae
+- Oxynoemacheilus galilaeus
+- Oxynoemacheilus phoxinoides
+- Oxynoemacheilus seyhanensis
+- Oxynoemacheilus simavicus
+- Oxynoemacheilus tigris
+- Pamphorichthys pertapeh
+- Parabotia brevirostris
+- Paraclinus walkeri
+- Parahucho perryi
+- Parakysis notialis
+- Parapsilorhynchus prateri
+- Paraschistura chrysicristinae
+- Parauchenoglanis buettikoferi
+- Paretroplus dambabe
+- Paretroplus gymnopreopercularis
+- Paretroplus menarambo
+- Parosphromenus alfredi
+- Parosphromenus gunawani
+- Parosphromenus ornaticauda
+- Parosphromenus phoenicurus
+- Parosphromenus quindecim
+- Peckoltia capitulata
+- Pelangia mbutaensis
+- Pelasgus epiroticus
+- Pethia pookodensis
+- Phalloptychus eigenmanni
+- Phallotorynus fasciolatus
+- Phreatobius sanguijuela
+- Pimelodella spelaea
+- Pimelodus grosskopfii
+- Pinniwallago kanpurensis
+- Plesioptopoma curvidens
+- Polyodon spathula
+- Polyprion americanus
+- Polysteganus undulosus
+- Poropuntius chonglingchungi
+- Poropuntius cogginii
+- Poropuntius exiguus
+- Priapichthys puetzi
+- Protocobitis polylepis
+- Psalidodon hermosus
+- Pseudancistrus megacephalus
+- Pseudepapterus gracilis
+- Pseudobarbus burchelli
+- Pseudobarbus senticeps
+- Pseudomugil reticulatus
+- Pseudophoxinus elizavetae
+- Pseudophoxinus hasani
+- Pseudophoxinus maeandricus
+- Pseudophoxinus ninae
+- Pseudophoxinus syriacus
+- Pseudotocinclus juquiae
+- Pseudotropheus cyaneorhabdos
+- Pseudoxiphophorus attenuatus
+- Psilorhynchus tenura
+- Ptychidio jordani
+- Ptychochromis insolitus
+- Ptychochromoides itasy
+- Puntius deccanensis
+- Puntius madhusoodani
+- Quintana atrizona
+- Rasbora armitagei
+- Rectoris longibarbus
+- Rhabdalestes leleupi
+- Rhamdella montana
+- Rhamdia enfurnada
+- Rhamdia guasarensis
+- Rhamdia xetequepeque
+- Rheocles derhami
+- Rhodeus cyanorostris
+- Rhodeus ocellatus ssp. smithii
+- Rutilus atropatenus
+- Rutilus sojuchbulagi
+- Salmo balcanicus
+- Salmo cettii
+- Salmo ezenami
+- Salmo fibreni
+- Salmo ischchan
+- Salmo salar
+- Salmo trutta ssp. aralensis
+- Salmo viridis
+- Salvelinus salvelinoinsularis
+- Salvelinus willoughbii
+- Sarotherodon knauerae
+- Sarotherodon lamprechti
+- Sashatherina gigantea
+- Scaphirhynchus albus
+- Scaphognathops theunensis
+- Scardinius scardafa
+- Schistura leukensis
+- Schistura madhavai
+- Schistura nasifilis
+- Schistura papulifera
+- Schistura scripta
+- Schistura spiloptera
+- Schistura tenura
+- Schizothorax biddulphi
+- Schizothorax grahami
+- Schizothorax integrilabiatus
+- Schizothorax labrosus
+- Schizothorax longibarbus
+- Schizothorax microstomus
+- Schizothorax nepalensis
+- Schizothorax ninglangensis
+- Schizothorax raraensis
+- Sciaena callaensis
+- Scriptaphyosemion etzeli
+- Scriptaphyosemion schmitti
+- Serranochromis robustus
+- Serrasalmus nalseni
+- Sewellia albisuera
+- Sewellia breviventralis
+- Silhouettea flavoventris
+- Simpsonichthys zonatus
+- Sinocyclocheilus grahami
+- Sinocyclocheilus luopingensis
+- Sinocyclocheilus yangzongensis
+- Sinogastromyzon dezeensis
+- Sinorhodeus microlepis
+- Squalius cappadocicus
+- Squalius lucumonis
+- Sternarchorhynchus gnomus
+- Sternarchorhynchus higuchii
+- Sternarchorhynchus jaimei
+- Stiphodon discotorquatus
+- Stiphodon martenstyni
+- Stiphodon rubromaculatus
+- Sturisomatichthys frenatus
+- Syngnathus watermeyeri
+- Synodontis dekimpei
+- Synodontis guttatus
+- Synodontis macrophthalmus
+- Synodontis tourei
+- Synodontis xiphias
+- Systomus compressiformis
+- Takifugu chinensis
+- Teleogramma brichardi
+- Telestes fontinalis
+- Telestes miloradi
+- Telestes polylepis
+- Tellia apodus
+- Tembeassu marauna
+- Thymichthys politus
+- Tilapia guinasana
+- Tor remadevii
+- Trichogenes claviger
+- Trichomycterus belensis
+- Trichomycterus itacarambiensis
+- Trichomycterus minus
+- Trichomycterus ramosus
+- Trichomycterus santanderensis
+- Trichomycterus therma
+- Trichomycterus varii
+- Trichomycterus venulosus
+- Trigonostigma somphongsi
+- Triplophysa kashmirensis
+- Triplophysa lacustris
+- Triplophysa parvus
+- Troglonectes translucens
+- Typhleotris mararybe
+- Typhlobelus auriculatus
+- Valencia letourneuxi
+- Valencia robertae
+- Xenoclarias eupogon
+- Xenocypris yunnanensis
+- Xenotoca doadrioi
+- Xenotoca lyonsi
+- Xiurenbagrus dorsalis
+- Yunnanilus analis
+- Yunnanilus bajiangensis
+- Yunnanilus discoloris
+- Yunnanilus elakatis
+- Yunnanilus macrositanus
+- Yunnanilus obtusirostris
+- Zenarchopterus robertsi
+- Zingel balcanicus
