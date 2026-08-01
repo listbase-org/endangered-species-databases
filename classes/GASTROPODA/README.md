@@ -1,0 +1,493 @@
+# GASTROPODA — IUCN Critically Endangered Species Database
+
+441 records for **GASTROPODA**.
+
+## Download
+
+| Format | Link |
+|---|---|
+| **SQLite / SQL** (all data) | [GitHub Releases](https://github.com/listbase-org/endangered-species-databases/releases) |
+| **Excel / CSV / PDF** | [listbase.org](https://listbase.org/en/science/) |
+
+## Preview
+
+| taxonid | scientific_name | main_common_name | kingdom_name | phylum_name | class_name | order_name | family_name | genus_name | category | taxonomic_authority |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 39942 | Inflectarius magazinensis | Magazine Mountain Middle-toothed Snail | ANIMALIA | MOLLUSCA | GASTROPODA | STYLOMMATOPHORA | POLYGYRIDAE | Inflectarius | CR | (Pilsbury &amp;amp; Ferris, 1907) |
+| 40069 | Boucardicus simplex |  | ANIMALIA | MOLLUSCA | GASTROPODA | ARCHITAENIOGLOSSA | CYCLOPHORIDAE | Boucardicus | CR | Emberton &amp;amp; Pearce, 1999 |
+| 40070 | Boucardicus fortistriatus |  | ANIMALIA | MOLLUSCA | GASTROPODA | ARCHITAENIOGLOSSA | CYCLOPHORIDAE | Boucardicus | CR | Emberton &amp;amp; Pearce, 1999 |
+| 40074 | Boucardicus fidimananai |  | ANIMALIA | MOLLUSCA | GASTROPODA | ARCHITAENIOGLOSSA | CYCLOPHORIDAE | Boucardicus | CR | Emberton &amp;amp; Pearce, 1999 |
+| 40083 | Natalina beyrichi | Pondoland Cannibal Snail | ANIMALIA | MOLLUSCA | GASTROPODA | STYLOMMATOPHORA | RHYTIDIDAE | Natalina | CR | (Von Martens, 1890) |
+| 40095 | Ichnusomunda sacchii |  | ANIMALIA | MOLLUSCA | GASTROPODA | STYLOMMATOPHORA | HYGROMIIDAE | Ichnusomunda | CR | Giusti &amp;amp; Manganelli, 1998 |
+| 40096 | Xerosecta giustii |  | ANIMALIA | MOLLUSCA | GASTROPODA | STYLOMMATOPHORA | GEOMITRIDAE | Xerosecta | CR | Manganelli &amp;amp; Favilli, 1996 |
+| 40716 | Cookeconcha contorta |  | ANIMALIA | MOLLUSCA | GASTROPODA | STYLOMMATOPHORA | ENDODONTIDAE | Cookeconcha | CR | (Ferussac, 1825) |
+| 40717 | Endodonta apiculata |  | ANIMALIA | MOLLUSCA | GASTROPODA | STYLOMMATOPHORA | ENDODONTIDAE | Endodonta | CR | (Ancey, 1889) |
+| 41880 | Haliotis cracherodii | Black Abalone | ANIMALIA | MOLLUSCA | GASTROPODA | LEPETELLIDA | HALIOTIDAE | Haliotis | CR | Leach, 1814 |
+| ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... |
+
+*Showing 10 of 441 records*
+
+## Schema
+
+```sql
+SELECT * FROM species WHERE class_name = 'GASTROPODA';
+```
+
+## Stats
+
+- **441** records
+- **441** entries
+
+## Browse & Download
+
+📊 **[View on ListBase](https://listbase.org/en/science/)**
+
+---
+
+Part of [IUCN Critically Endangered Species Database](https://github.com/listbase-org/endangered-species-databases) — 9,586 records.
+
+Made with data from [ListBase.org](https://listbase.org) — Free Reference Tables & Lists
+
+## All Entries (441)
+
+- Aaadonta constricta ssp. babelthuapi
+- Aaadonta constricta ssp. constricta
+- Aaadonta constricta ssp. komakanensis
+- Aaadonta fuscozonata ssp. depressa
+- Aaadonta fuscozonata ssp. fuscozonata
+- Acroloxus macedonicus
+- Actinella arridens
+- Adeuomphalus collinsi
+- Adeuomphalus elegans
+- Afrogyrorbis concavus
+- Afrogyrorbis subtilis
+- Albinaria mavromoustakisi
+- Albinaria rechingeri
+- Albinaria retusa
+- Alzoniella galaica
+- Alzoniella iberopyrenaica
+- Alzoniella marianae
+- Alzoniella onatensis
+- Anagastina hadouphylax
+- Anagastina matjasici
+- Arinia boreoborneensis
+- Arinia dentifera
+- Arinia oviformis
+- Arinia simplex
+- Arion luisae
+- Atlantica calathoides
+- Atlantica gomerensis
+- Atlantica putrescens
+- Attebania bernasconii
+- Azorivitrina angulosa
+- Belgrandia alcoaensis
+- Belgrandia bonelliana
+- Belgrandia moitessieri
+- Belgrandia varica
+- Belgrandiella boetersi
+- Belgrandiella cavernica
+- Belgrandiella kreisslorum
+- Belgrandiella multiformis
+- Bertia cambojiensis
+- Bithynia kastorias
+- Boucardicus fidimananai
+- Boucardicus fortistriatus
+- Boucardicus simplex
+- Bruceiella wareni
+- Bulimulus achatellinus
+- Bulimulus adserseni
+- Bulimulus chemitzioides
+- Bulimulus curtus
+- Bulimulus deridderi
+- Bulimulus duncanus
+- Bulimulus galapaganus
+- Bulimulus habeli
+- Bulimulus indefatigabilis
+- Bulimulus sp. nov. &#39;josevillani&#39;
+- Bulimulus sp. nov. &#39;krameri&#39;
+- Bulimulus sp. nov. &#39;nilsodhneri&#39;
+- Bulimulus sp. nov. &#39;tuideroyi&#39;
+- Bulimulus sp. nov. &#39;vanmoli&#39;
+- Bythinella eutrepha
+- Bythinella gloeeri
+- Bythinella lunzensis
+- Bythinella markovi
+- Bythinella turca
+- Bythiospeum dubium
+- Bythiospeum gonostoma
+- Bythiospeum husmanni
+- Bythiospeum pellucidum
+- Bythiospeum putei
+- Bythiospeum turritum
+- Bythiospeum wiaaiglica
+- Caledoconcha carnosa
+- Canariella jandiaensis
+- Canariella ronceroi
+- Canarivitrina falcifera
+- Carinigera drenovoensis
+- Carinigera tantilla
+- Cecilioides jeskalovicensis
+- Cernuella amanda
+- Cernuella aradasii
+- Chamalycaeus microconus
+- Chamalycaeus mixtus
+- Charopa lafargei
+- Charpentieria crassicostata
+- Charpentieria ferrox
+- Charpentieria spezialensis
+- Cincinna kizakikoensis
+- Clathrosepta becki
+- Cleopatra cridlandi
+- Coneuplecta turrita
+- Conturbatia crenata
+- Conus lugubris
+- Conus mordeirae
+- Conus salreiensis
+- Cookeconcha contorta
+- Corneola crombezi
+- Corrosella atlasensis
+- Corrosella mahouchii
+- Corrosella marocana
+- Corrosella pallaryi
+- Corrosella wakrimi
+- Crosseana crosseana
+- Cryptella alegranzae
+- Cryptella tamaranensis
+- Dalmatella sketi
+- Daphniola hadei
+- Daphniola louisi
+- Delavaya dianchiensis
+- Delos gardineri
+- Dianella schlickumi
+- Dianella thiesseana
+- Diplommatina cacuminulus
+- Diplommatina madaiensis
+- Dracogyra subfuscus
+- Dupontia levensonia
+- Elimia bellacrenata
+- Endodonta apiculata
+- Eua globosa
+- Eua mauga
+- Eupaludestrina dobrogica
+- Falsipyrgula beysehirana
+- Fucaria mystax
+- Gabbia alticola
+- Gabbiella barthi
+- Gabbiella candida
+- Gabbiella depressa
+- Gabbiella matadina
+- Gabbiella neothaumaeformis
+- Gabbiella parva
+- Gabbiella walleri
+- Geomitra coronula
+- Geomitra grabhami
+- Gigantopelta aegis
+- Giustia costata
+- Giustia mellalensis
+- Giustia saidai
+- Glabrennea silhouettensis
+- Gocea ohridana
+- Gonatorhaphe lauensis
+- Graecoanatolica brevis
+- Graecoanatolica conica
+- Graecoanatolica vegorriticola
+- Graecorientalia vrissiana
+- Graziana adlitzensis
+- Grossuana tembii
+- Grossuana thasia
+- Grossuana thracica
+- Grossuana vurliana
+- Gulella puzeyi
+- Gulella salpinx
+- Gyliotrachela luctans
+- Gyraulus ioanis
+- Gyraulus shasi
+- Hadopyrgus ngataana
+- Hadziella rudnicae
+- Haliotis corrugata
+- Haliotis cracherodii
+- Haliotis fulgens
+- Haliotis rubiginosa
+- Haliotis rufescens
+- Haliotis sorenseni
+- Haliotis walallensis
+- Hauffenia lucidula
+- Hauffenia tovunica
+- Heideella sp. nov. &#39;valai&#39;
+- Helicrenion reticulatum
+- Hemicycla efferata
+- Hemicycla paeteliana
+- Hemistomia aquilonaris
+- Hemistomia gorotitei
+- Hemistomia lacinia
+- Hemistomia neku
+- Hemistomia shostakovichi
+- Hemistomia xaracuu
+- Hemistomia yalayu
+- Henrigirardia wienini
+- Hyalogyra vitrinelloides
+- Hydrobia anatolica
+- Hydrobia rheophila
+- Hypselostoma elephas
+- Ichnusomunda sacchii
+- Iglica soussensis
+- Iglica velkovrhi
+- Iglica wolfischeri
+- Iheyaspira lequios
+- Incertihydrobia teesdalei
+- Inflectarius magazinensis
+- Iphinopsis boucheti
+- Islamia anatolica
+- Islamia bendidis
+- Islamia bunarbasa
+- Islamia edlingeri
+- Islamia graeca
+- Islamia pseudorientalica
+- Islamia trichoniana
+- Islamia zermanica
+- Janulus pompylius
+- Jubaia aethiopica
+- Kerkia kusceri
+- Kirelia carinata
+- Kirelia murtici
+- Kuschelita inflata
+- Kuschelita mica
+- Laeviphitus japonicus
+- Lamellomphalus manusensis
+- Lanzaia skradinensis
+- Lauopa mbalavuana
+- Leiorhagium granum
+- Leiorhagium mussorgskyi
+- Leiostyla cassida
+- Lepetodrilus japonicus
+- Lepetodrilus schrolli
+- Leptogyra inflata
+- Leptoxis melanoides
+- Lerniana tritonum
+- Liburnica harpya
+- Lindbergia beroni
+- Lindbergia gittenbergeri
+- Lirapex politus
+- Lurifax japonicus
+- Lyhnidia hadzii
+- Lyhnidia karamani
+- Lyhnidia stankovici
+- Lymnaea arachleica
+- Maafu thaumasius
+- Macedonica martae
+- Madagasikara zazavavindrano
+- Madgeaconcha sevathiani
+- Malaprespia albanica
+- Margarites manusensis
+- Margarya monodi
+- Margarya yangtsunghaiensis
+- Marstoniopsis armoricana
+- Marstoniopsis graeca
+- Marstoniopsis vrbasi
+- Melanoides agglutinans
+- Melanoides voltae
+- Melanopsis ammonis
+- Melanopsis brevicula
+- Melanopsis chlorotica
+- Melanopsis germaini
+- Melanopsis infracincta
+- Melanopsis khabourensis
+- Melanopsis pachya
+- Melanopsis penchinati
+- Melanopsis saharica
+- Mercuria bakeri
+- Mercuria punica
+- Mercuria sarahae
+- Mercuria tingitana
+- Metafruticicola pieperi
+- Microcolpia parreyssii
+- Monilearia arguineguinensis
+- Monilearia granostriata
+- Monilearia pulverulenta
+- Monilearia tumulorum
+- Montserratina becasis
+- Napaeus arinagaensis
+- Napaeus exilis
+- Napaeus osoriensis
+- Napaeus teobaldoi
+- Natalina beyrichi
+- Notharinia sp. nov. &#39;Khoe La &amp; Ong&#39;
+- Notharinia sp. nov. &#39;Khoe La&#39;
+- Ohridohauffenia minuta
+- Omphalotropis ingens
+- Opisthostoma decrespignyi
+- Opisthostoma fraternum
+- Opisthostoma inornatum
+- Opisthostoma jucundum
+- Opisthostoma mirabile
+- Opisthostoma otostoma
+- Opisthostoma perspectivum
+- Opisthostoma thersites
+- Opisthostoma trapezium
+- Ouagapia ratusukuni
+- Pachnodus oxoniensis
+- Paladilhiopsis janinensis
+- Paladilhiopsis neaaugustensis
+- Paladilhiopsis turrita
+- Paraboysidia serpa
+- Parabythinella malaprespensis
+- Paralepetopsis rosemariae
+- Partula assimilis
+- Partula compressa
+- Partula cramptoni
+- Partula incrassa
+- Partula laevigata
+- Partula leefei
+- Partula meyeri
+- Partula obesa
+- Partula rufa
+- Partula vanikorensis
+- Pettancylus toroensis
+- Phymorhynchus oculatus
+- Physella johnsoni
+- Physella wrighti
+- Placostylus koroensis
+- Placostylus mbengensis
+- Plagigeyeria montenigrina
+- Planorbella columbiensis
+- Planorbidella depressa
+- Plectostoma charasense
+- Plectostoma dindingensis
+- Plectostoma retrovertens
+- Plectostoma tenggekensis
+- Plectostoma turriforme
+- Plectostoma umbilicatum
+- Poecilozonites bermudensis
+- Poecilozonites circumfirmatus
+- Pomacea ocanensis
+- Pontobelgrandiella bachkovoensis
+- Potadoma angulata
+- Potadoma bicarinata
+- Potadoma buttikoferi
+- Potadoma kadeii
+- Potadoma riperti
+- Potadoma togoensis
+- Potadoma wansoni
+- Potamopyrgus acus
+- Potamopyrgus oppidanus
+- Prespiana lacustris
+- Prespolitorea malaprespensis
+- Prespolitorea valvataeformis
+- Priceconcha tuvuthaensis
+- Priodiscus spinosus
+- Provanna lucida
+- Provanna segonzaci
+- Pseudamnicola leprevieri
+- Pseudamnicola ouarzazatensis
+- Pseudamnicola ramosae
+- Pseudobithynia euboeensis
+- Pseudobithynia falniowskii
+- Pseudobithynia kathrinae
+- Pseudobithynia panetolis
+- Pseudocleopatra dartevellei
+- Pseudocleopatra togoensis
+- Pseudogibbula cara
+- Pseudogibbula duponti
+- Pseudoislamia balcanica
+- Puncturella rimaizenaensis
+- Puncturella solis
+- Pyrgohydrobia jablanicensis
+- Pyrgulopsis ventricosa
+- Pyropelta bohlei
+- Pyropelta yamato
+- Radomaniola dolens
+- Radomaniola elongata
+- Radomaniola lacustris
+- Rhachistia aldabrae
+- Sadleriana cavernosa
+- Samoana bellula
+- Samoana cramptoni
+- Samoana decussatula
+- Samoana dryas
+- Samoana ganymedes
+- Samoana inflata
+- Samoana medana
+- Samoana minuta
+- Samoana pilsbryi
+- Samoana stevensoniana
+- Sardohoratia sulcata
+- Saxurinator labiatus
+- Saxurinator orthodoxus
+- Segmentorbis excavatus
+- Septariellina congolensis
+- Serratorotula acarinata
+- Sesara sp. nov. &#39;Bai Voi&#39;
+- Sierraia outambensis
+- Sinployea angularis
+- Sinployea navutuenis
+- Soapitia dageti
+- Stankovicia baicaliiformis
+- Stomacosmethis balingensis
+- Succinea rotumana
+- Sulawesidrobia abreui
+- Sulawesidrobia anceps
+- Sulawesidrobia bicolor
+- Sulawesidrobia datar
+- Sulawesidrobia mahalonaensis
+- Sulawesidrobia megalodon
+- Sulawesidrobia perempuan
+- Sulawesidrobia soedjatmokoi
+- Sulawesidrobia towutiensis
+- Sulawesidrobia yunusi
+- Symmetromphalus hageni
+- Tacheocampylaea romagnolii
+- Tandonia lagostana
+- Tanousia zrmanjae
+- Tarraconia gasulli
+- Thaumatodon corrugata
+- Thaumatodon spirrhymatum
+- Theodoxus altenai
+- Theodoxus baeticus
+- Theodoxus valentinus
+- Tomichia cawstoni
+- Tomichia natalensis
+- Tomichia tristis
+- Trachycystis clifdeni
+- Trachycystis placenta
+- Trachyochridia filocincta
+- Travunijana tribunicae
+- Triangularis nuda
+- Trichonia trichonica
+- Trochomorpha kambarae
+- Trochomorpha moalensis
+- Trochomorpha planoconus
+- Trochomorpha tuvuthae
+- Tropinauta sinusdulcensis
+- Tsoukatosia evauemgei
+- Tylomelania abendanoni
+- Tylomelania bakara
+- Tylomelania baskasti
+- Tylomelania confusa
+- Tylomelania hannelorae
+- Tylomelania inconspicua
+- Tylomelania insulaesacrae
+- Tylomelania kruimeli
+- Tylomelania mahalonensis
+- Tylomelania masapensis
+- Tylomelania sinabartfeldi
+- Tylomelania tominangensis
+- Tylomelania turriformis
+- Tylomelania wesseli
+- Tylomelania wolterecki
+- Tylomelania zeamais
+- Tyrrheniberus sardonius
+- Valvatorbis mauritii
+- Vatusila kondoi
+- Vatusila nayauana
+- Ventsia tricarinata
+- Vermetum festinans
+- Vitrea pieperiana
+- Wollastonaria jessicae
+- Wollastonaria klausgrohi
+- Wollastonaria vermetiformis
+- Xerosecta giustii
+- Xerotricha garachicoensis
+- Zaumia kusceri
+- Zaumia sanctizaumi
+- Zonites invitus
+- Zonites nautarum
